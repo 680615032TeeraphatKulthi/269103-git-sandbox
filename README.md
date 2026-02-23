@@ -35,9 +35,15 @@
    * Explain why it's essential for new engineers (in your own words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+chmod
+Function: Use for change and see permission(read/write/execute) of other users in any project
+Why it’s essential for new engineers: Permission issues are common problem that make anyone can not run or can not access file, especially when change device or work together with your group.
+
+grep
+Function: Use for search matching pattern in file or result of any command
+Why it’s essential for new engineers: In real work we always see a long log or a lot of config file, reading word by word lost much of time, so grep can help in this situation
 
 2. After one and a half years in the ISNE program, what advice would you give to prospective ISNE students? (Minimum 50 words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+After one and half years in ISNE program, my advice to prospective ISNE students is to build strong fundamentals and practice consistently. Linux subject isn't that hard. Don't just memorize commands, you should understand why things work also, especially permissions, networking bassic, Git regularly and learn to read error messages. Finally, manage your time well and dont hesitate to ask questions to the teacher.
